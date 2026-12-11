@@ -1,53 +1,48 @@
-# Hey, I'm YaKo 👋
+# YaKo
 
-### Independent Software Developer · Building tools, automation, and games
+**Independent Software Developer**  
+Automation · AI-Assisted Tools · Game Development
 
-I build software with a focus on practical automation, polished user experiences, and ideas that solve real problems. I’m currently developing projects across desktop software, AI-assisted workflows, and game development.
+I design and build software that makes complex workflows simpler. My work spans desktop applications, creator tools, automation systems, and original game experiences.
 
 **Built with purpose. Made to work.**
 
 ---
 
-## 🚀 Featured Projects
+## Selected Work
 
 ### [SOE Auto-Clip](https://github.com/imyako/soe-auto-clip)
-An AI-assisted video clipping and creator workflow tool. Focused on discovering strong moments, generating vertical clips, learning from feedback, and streamlining the publishing workflow.
+An AI-assisted creator workflow for discovering strong video moments, producing short-form clips, learning from feedback, and organizing publishing tasks.
 
 ### Clean My Ride
-A Roblox cleaning and progression game concept featuring interactive tools, upgrade systems, quests, maps, and multiplayer-friendly gameplay.
+A multiplayer Roblox cleaning and progression game in development, featuring interactive tools, upgrades, missions, maps, and player progression.
 
 ### Game Development
-Exploring Unreal Engine 5 and Roblox Studio to build original gameplay experiences, systems, and environments.
+Building and exploring original gameplay systems and environments with Unreal Engine 5 and Roblox Studio.
 
 ---
 
-## 🛠️ Technologies & Tools
+## Focus Areas
 
-| Area | Tools |
-|---|---|
-| Languages | Python, JavaScript, Lua |
-| Web | HTML, CSS |
-| Game Development | Unreal Engine 5, Roblox Studio |
-| Automation & Workflow | GitHub Actions, desktop automation |
-| Development | Git, GitHub |
+- **Software engineering:** practical application features, maintainable code, and reliable workflows.
+- **Automation:** tools that reduce repetitive work and connect multi-step processes.
+- **AI-assisted products:** useful workflows built around AI capabilities.
+- **Game development:** gameplay systems, progression, UI, and interactive worlds.
 
-*This list reflects tools I work with and explore across my projects.*
+## Tools & Technologies
 
----
+**Languages:** Python · JavaScript · Lua · HTML · CSS  
+**Game engines:** Unreal Engine 5 · Roblox Studio  
+**Workflow:** Git · GitHub · GitHub Actions
 
-## 🎯 What I'm Working Toward
-
-- Building reliable software that feels finished, not just functional.
-- Creating useful AI-assisted tools and automation.
-- Developing original games and interactive experiences.
-- Improving through iteration, testing, and real-world feedback.
+*Technologies are used across projects and areas of ongoing development.*
 
 ---
 
-## 🌐 Find My Work
+## Connect
 
-- **GitHub:** [@imyako](https://github.com/imyako)
-- **Projects:** [SOE Auto-Clip](https://github.com/imyako/soe-auto-clip)
+- GitHub: [@imyako](https://github.com/imyako)
+- Featured project: [SOE Auto-Clip](https://github.com/imyako/soe-auto-clip)
 
 ---
 
