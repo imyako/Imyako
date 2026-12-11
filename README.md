@@ -48,15 +48,16 @@
   <img src="https://img.shields.io/badge/Roblox%20Studio-00A2FF?style=for-the-badge&logo=roblox&logoColor=white" alt="Roblox Studio"/>
 </p>
 
-## 📊 GitHub
+## 📊 GitHub Activity
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=imyako&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github" alt="YaKo GitHub statistics"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=imyako&layout=compact&hide_border=true&theme=tokyonight" alt="Most used languages"/>
+  <img src="https://streak-stats.demolab.com?user=imyako&theme=tokyonight&hide_border=true" alt="YaKo GitHub contribution streak"/>
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=imyako&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/>
+  <a href="https://github.com/imyako?tab=repositories">Explore my repositories</a>
+  ·
+  <a href="https://github.com/imyako?tab=overview">View my contribution activity</a>
 </p>
 
 ## 🤝 Connect
