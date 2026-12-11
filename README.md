@@ -1,56 +1,73 @@
-# YaKo
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=venom&height=180&color=0:071426,50:123C72,100:00C2FF&text=YaKo&fontColor=FFFFFF&fontSize=64&fontAlignY=48&desc=Software%20Developer%20%7C%20Computer%20Science%20Graduate&descAlignY=72&descSize=16" width="100%" alt="YaKo — Software Developer" />
+</p>
 
-**Independent Software Developer**  
-Automation · AI-Assisted Tools · Game Development
+<p align="center">
+  <a href="https://github.com/imyako"><img src="https://img.shields.io/badge/GitHub-imyako-111827?style=for-the-badge&logo=github" alt="GitHub"/></a>
+  <a href="https://github.com/imyako/soe-auto-clip"><img src="https://img.shields.io/badge/Featured%20Project-SOE%20Auto--Clip-0A66C2?style=for-the-badge&logo=github" alt="SOE Auto-Clip"/></a>
+</p>
 
-I design and build software that makes complex workflows simpler. My work spans desktop applications, creator tools, automation systems, and original game experiences.
+<h2 align="center">Hey, I'm YaKo 👋</h2>
 
-**Built with purpose. Made to work.**
-
----
-
-## Selected Work
-
-### [SOE Auto-Clip](https://github.com/imyako/soe-auto-clip)
-An AI-assisted creator workflow for discovering strong video moments, producing short-form clips, learning from feedback, and organizing publishing tasks.
-
-### Clean My Ride
-A multiplayer Roblox cleaning and progression game in development, featuring interactive tools, upgrades, missions, maps, and player progression.
-
-### Game Development
-Building and exploring original gameplay systems and environments with Unreal Engine 5 and Roblox Studio.
+<p align="center">
+  <strong>Computer Science Graduate · Software Developer · Independent Builder</strong><br/>
+  I design and build software, automation tools, AI-assisted workflows, and interactive experiences.
+</p>
 
 ---
 
-## Focus Areas
+## 👨‍💻 About
 
-- **Software engineering:** practical application features, maintainable code, and reliable workflows.
-- **Automation:** tools that reduce repetitive work and connect multi-step processes.
-- **AI-assisted products:** useful workflows built around AI capabilities.
-- **Game development:** gameplay systems, progression, UI, and interactive worlds.
+- 🎓 **Computer Science graduate** with an interest in practical software engineering and building useful products.
+- 💻 Building under **YaKo**, my independent developer brand.
+- ⚙️ Interested in automation, desktop applications, AI-assisted tools, and full-stack development.
+- 🎮 Exploring game development with Unreal Engine 5 and Roblox Studio.
+- 🚀 Focused on turning ideas into polished, reliable software.
 
-## Tools & Technologies
+## 🖥️ Projects & Products
 
-**Languages:** Python · JavaScript · Lua · HTML · CSS  
-**Game engines:** Unreal Engine 5 · Roblox Studio  
-**Workflow:** Git · GitHub · GitHub Actions
+### Products & active development
 
-*Technologies are used across projects and areas of ongoing development.*
+| Project | Description | Status |
+|---|---|---|
+| [SOE Auto-Clip](https://github.com/imyako/soe-auto-clip) | Windows-first AI-assisted video discovery, clipping, editing, and creator workflow application. | Active development |
+| Clean My Ride | Multiplayer Roblox cleaning and progression game with tools, upgrades, missions, maps, and player progression. | In development |
+| NO WAY OUT | Top-down zombie car roguelite concept set in a rain-soaked, overrun Seattle. | In development |
+
+## 🧰 Technologies & Tools
+
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=111111" alt="JavaScript"/>
+  <img src="https://img.shields.io/badge/Lua-2C2D72?style=for-the-badge&logo=lua&logoColor=white" alt="Lua"/>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/>
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3"/>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  <img src="https://img.shields.io/badge/Unreal%20Engine-0E1128?style=for-the-badge&logo=unrealengine&logoColor=white" alt="Unreal Engine"/>
+  <img src="https://img.shields.io/badge/Roblox%20Studio-00A2FF?style=for-the-badge&logo=roblox&logoColor=white" alt="Roblox Studio"/>
+</p>
+
+## 📊 GitHub
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=imyako&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github" alt="YaKo GitHub statistics"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=imyako&layout=compact&hide_border=true&theme=tokyonight" alt="Most used languages"/>
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=imyako&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/>
+</p>
+
+## 🤝 Connect
+
+- **GitHub:** [github.com/imyako](https://github.com/imyako)
+- **Featured work:** [SOE Auto-Clip](https://github.com/imyako/soe-auto-clip)
 
 ---
 
-## Connect
-
-- GitHub: [@imyako](https://github.com/imyako)
-- Featured project: [SOE Auto-Clip](https://github.com/imyako/soe-auto-clip)
-
----
-
-<div align="center">
-
-**A YaKo Product**  
-*Built with purpose. Made to work.*
-
-© 2026 YaKo. All rights reserved.
-
-</div>
+<p align="center">
+  <strong>YaKo</strong><br/>
+  <em>Built with purpose. Made to work.</em><br/>
+  <sub>Made by YaKo · © 2026</sub>
+</p>
