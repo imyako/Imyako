@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&height=180&color=0:071426,50:123C72,100:00C2FF&text=YaKo&fontColor=FFFFFF&fontSize=64&fontAlignY=48&desc=Software%20Developer%20%7C%20Computer%20Science%20Graduate&descAlignY=72&descSize=16" width="100%" alt="YaKo — Software Developer" />
+  <img src="https://capsule-render.vercel.app/api?type=venom&height=180&color=0:071426,50:123C72,100:00C2FF&text=YaKo&fontColor=FFFFFF&fontSize=64&fontAlignY=48&desc=Software%20Developer%20%7C%20Computer%20Science&descAlignY=72&descSize=16" width="100%" alt="YaKo — Software Developer" />
 </p>
 
 <p align="center">
@@ -10,7 +10,7 @@
 <h2 align="center">Hey, I'm YaKo 👋</h2>
 
 <p align="center">
-  <strong>Computer Science Graduate · Software Developer · Independent Builder</strong><br/>
+  <strong>Associate Degree in Computer Science · Software Developer · Independent Builder</strong><br/>
   I design and build software, automation tools, AI-assisted workflows, and interactive experiences.
 </p>
 
@@ -18,7 +18,7 @@
 
 ## 👨‍💻 About
 
-- 🎓 **Computer Science graduate** with an interest in practical software engineering and building useful products.
+- 🎓 **Associate Degree in Computer Science** — Pierce College, Washington.
 - 💻 Building under **YaKo**, my independent developer brand.
 - ⚙️ Interested in automation, desktop applications, AI-assisted tools, and full-stack development.
 - 🎮 Exploring game development with Unreal Engine 5 and Roblox Studio.
